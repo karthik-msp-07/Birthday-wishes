@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Duplicate JPG frames (webp is used in production build)
+1st/*.jpg
+2nd/*.jpg
