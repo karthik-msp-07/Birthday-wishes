@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A premium interactive scroll-driven birthday celebration cake animation.">
+  <title>Happy Birthday! 🎂</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="components/MemoryGallery/memory-gallery.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎂</text></svg>">
+</head>
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div id="loading-screen">
+    <div class="loading-content">
+      <div class="loading-text">Preparing a special surprise...</div>
+      <div class="progress-bar-container">
+        <div id="progress-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVIGATION BAR -->
+  <nav id="glass-nav" class="hidden">
+    <div class="nav-logo">
+      ✨ Birthday Surprise
+    </div>
+    <div class="nav-links">
+      <a href="#intro" data-frame="1">Start</a>
+      <a href="#baking" data-frame="126">The Baking</a>
+      <a href="#wish" data-frame="364">Make a Wish</a>
+    </div>
+  </nav>
+
+  <!-- SCROLL PROGRESS -->
+  <div id="scroll-progress"></div>
+
+  <!-- FIXED CANVAS CONTAINER -->
+  <div id="scroll-container">
+    <canvas id="frame-canvas"></canvas>
+    <div id="vignette"></div>
+
+    <!-- TEXT OVERLAYS CONTAINER -->
+    <div id="text-overlays-container"></div>
+  </div>
+
+  <!-- FLOATING MUSIC PLAYER TOGGLE -->
+  <div id="music-container">
+    <button id="music-toggle" aria-label="Toggle background music">
+      <svg class="music-icon-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle class="disc-bg" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="rgba(0,0,0,0.6)" />
+        <circle class="disc-center" cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1" />
+        <path class="music-note" d="M12 6v8.25c-.41-.16-.86-.25-1.33-.25-1.84 0-3.33 1.12-3.33 2.5s1.49 2.5 3.33 2.5 3.33-1.12 3.33-2.5V8.5h4v2.75c-.41-.16-.86-.25-1.33-.25-1.84 0-3.33 1.12-3.33 2.5s1.49 2.5 3.33 2.5 3.33-1.12 3.33-2.5V6h-4z" fill="currentColor" />
+      </svg>
+      <span class="music-tooltip">Music Player</span>
+    </button>
+  </div>
+
+  <audio id="bg-music" src="audio/birthday.mp3" loop preload="none"></audio>
+
+  <script type="module" src="script.js"></script>
+  <script type="module" src="components/MemoryGallery/MemoryGallery.js"></script>
+</body>
+</html>
